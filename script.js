@@ -21,7 +21,7 @@ function populateDaySelects() {
     blank.textContent = '—';
     select.appendChild(blank);
 
-    for (let i = 1; i <= 15; i++) {
+    for (let i = 1; i <= 16; i++) {
       const opt = document.createElement('option');
       opt.value = String(i);
       opt.textContent = i;
